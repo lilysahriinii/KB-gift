@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Card &amp; Wish — Kaveine</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="rose-bg-body subpage-body">
+    <div id="petal-container"></div>
+
+    <main class="main-wrapper subpage-wrapper">
+        <div class="top-nav">
+            <a href="index.html" class="back-link">← Back to Start</a>
+            <a href="bouquet.html" class="back-link">Bouquet &amp; Photos →</a>
+        </div>
+
+        <!-- Birthday Card -->
+        <section class="stationery-section solo-note">
+            <div class="paper-card">
+                <p class="card-intro">Wishing you a truly lovely</p>
+                <h1 class="card-heading">22nd Birthday</h1>
+                <div class="divider">---♡---</div>
+                <p class="card-body">
+                    To my friend & cousin Kaveine,<br><br>
+                    Happy birthday once again.🌸 Another birthday, another year to thank God for bringing you into my life.Hope twenty-two suits you well.As you step into this new chapter with quiet poise, warmth, and strength, may you always remember how deeply appreciated you are.<br><br>
+                    May this year bring you peace of mind, wonderful memories, and every beautiful thing your heart has been quietly hoping for.
+                </p>
+                <div class="divider">─── ♡ ───</div>
+
+                <!-- EDIT YOUR NAME BELOW -->
+                <p class="signature">Always cheering for you,<br><span id="sender-name">[Lily]</span></p>
+            </div>
+        </section>
+
+        <!-- 3D Cake & Swaying Candles -->
+        <section class="cake-container">
+            <h2 class="section-title">Make a Twenty-Two Wish</h2>
+            <p class="how-to-use">
+                <strong>How to use:</strong> Click the button below to begin your wish. A <strong>40-second</strong> timer will start while you close your eyes and make a wish—when the countdown reaches zero, the candles will blow out automatically! Though I'm not there in person, I hope this little cake brings a smile to your face and adds a touch of magic to your birthday.
+            </p>
+
+            <div class="cake-3d-scene">
+                <div class="cake-3d">
+                    <!-- Pedestal Stand -->
+                    <div class="pedestal-top"></div>
+                    <div class="pedestal-stem"></div>
+                    <div class="pedestal-foot"></div>
+
+                    <!-- Bottom 3D Tier -->
+                    <div class="tier tier-bottom">
+                        <div class="tier-top-ellipse"></div>
+                        <div class="gold-ribbon"></div>
+                        <div class="drip-row">
+                            <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <!-- Top 3D Tier -->
+                    <div class="tier tier-top">
+                        <div class="tier-top-ellipse"></div>
+                        <div class="pearl-border">
+                            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                        </div>
+                        <div class="drip-row small-drips">
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <!-- Swaying "22" Candles -->
+                    <div class="candles-3d">
+                        <div class="sway-candle">
+                            <div class="candle-body"><span>2</span></div>
+                            <div class="candle-wick"></div>
+                            <div class="flame-3d"></div>
+                            <div class="smoke-wisp"></div>
+                        </div>
+                        <div class="sway-candle delay-sway">
+                            <div class="candle-body"><span>2</span></div>
+                            <div class="candle-wick"></div>
+                            <div class="flame-3d"></div>
+                            <div class="smoke-wisp"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p id="timer-status" class="timer-pill">Ready when you are — 40s wish timer</p>
+            <button type="button" id="wish-btn" class="aesthetic-btn">Start 40s Wish &amp; Blow Out ✨</button>
+            <p id="wish-feedback" class="wish-text hidden">May twenty-two be kind to you, make lots of memories,ones that will last even in your old age. 🌷🌻🌼</p>
+
+            <!-- Button to Go to Your Digital Gift (Bouquet + Photos on Page 3) -->
+            <div class="gift-cta">
+                <a href="bouquet.html#digital-gift" id="digital-gift-btn" class="gift-btn">Click to open Your Digital Gift 🎁</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
